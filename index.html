@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Te Rawr Mucho Dani ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    background:linear-gradient(to bottom,#ffd6e8,#fff0f6);
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* TITULOS */
+
+h1{
+    color:#ff4f81;
+    font-size:3rem;
+    margin-bottom:10px;
+    animation:flotar 2s infinite ease-in-out;
+    text-align:center;
+}
+
+#mensaje{
+    margin-top:25px;
+    font-size:1.4rem;
+    color:#444;
+    text-align:center;
+    padding:0 20px;
+}
+
+/* DINO */
+
+.dino{
+    position:relative;
+    width:320px;
+    height:260px;
+    animation:saltar 2s infinite ease-in-out;
+}
+
+/* cuerpo */
+
+.cuerpo{
+    position:absolute;
+    width:170px;
+    height:120px;
+    background:#79d65c;
+    border-radius:80px;
+    bottom:40px;
+    left:80px;
+}
+
+/* barriga */
+
+.barriga{
+    position:absolute;
+    width:90px;
+    height:70px;
+    background:#b8f29c;
+    border-radius:50%;
+    bottom:55px;
+    left:120px;
+}
+
+/* cabeza */
+
+.cabeza{
+    position:absolute;
+    width:120px;
+    height:100px;
+    background:#79d65c;
+    border-radius:60% 60% 55% 55%;
+    top:30px;
+    left:150px;
+}
+
+/* hocico */
+
+.hocico{
+    position:absolute;
+    width:55px;
+    height:40px;
+    background:#b8f29c;
+    border-radius:50px;
+    top:45px;
+    left:55px;
+}
+
+/* ojos */
+
+.ojo{
+    position:absolute;
+    width:18px;
+    height:18px;
+    background:white;
+    border-radius:50%;
+    top:28px;
+    left:25px;
+}
+
+.ojo::after{
+    content:"";
+    position:absolute;
+    width:8px;
+    height:8px;
+    background:black;
+    border-radius:50%;
+    top:5px;
+    left:5px;
+}
+
+.ojo2{
+    left:55px;
+}
+
+/* sonrisa */
+
+.boca{
+    position:absolute;
+    width:25px;
+    height:12px;
+    border-bottom:3px solid #333;
+    border-radius:0 0 30px 30px;
+    top:18px;
+    left:15px;
+}
+
+/* brazos */
+
+.brazo{
+    position:absolute;
+    width:40px;
+    height:14px;
+    background:#79d65c;
+    border-radius:20px;
+    top:120px;
+    left:110px;
+    transform-origin:right center;
+    animation:manita 1s infinite alternate;
+}
+
+.brazo2{
+    left:180px;
+}
+
+/* piernas */
+
+.pierna{
+    position:absolute;
+    width:28px;
+    height:60px;
+    background:#79d65c;
+    border-radius:20px;
+    bottom:0;
+    left:120px;
+}
+
+.pierna2{
+    left:190px;
+}
+
+/* cola */
+
+.cola{
+    position:absolute;
+    width:120px;
+    height:30px;
+    background:#79d65c;
+    border-radius:30px;
+    left:10px;
+    bottom:85px;
+    transform:rotate(-10deg);
+    transform-origin:right center;
+    animation:cola 1s infinite alternate;
+}
+
+/* picos */
+
+.pico{
+    position:absolute;
+    width:0;
+    height:0;
+    border-left:14px solid transparent;
+    border-right:14px solid transparent;
+    border-bottom:25px solid #5ab53f;
+    transform:rotate(-20deg);
+}
+
+.p1{ top:20px; left:120px; }
+.p2{ top:5px; left:145px; }
+.p3{ top:-5px; left:175px; }
+
+/* corazones */
+
+.corazon{
+    position:absolute;
+    font-size:25px;
+    animation:subir 4s linear forwards;
+}
+
+/* botón */
+
+button{
+    margin-top:25px;
+    padding:14px 30px;
+    border:none;
+    border-radius:40px;
+    background:#ff4f81;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+/* animaciones */
+
+@keyframes subir{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-400px);
+        opacity:0;
+    }
+}
+
+@keyframes flotar{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-6px);
+    }
+}
+
+@keyframes saltar{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-12px);
+    }
+}
+
+@keyframes cola{
+    from{
+        transform:rotate(-15deg);
+    }
+    to{
+        transform:rotate(5deg);
+    }
+}
+
+@keyframes manita{
+    from{
+        transform:rotate(-10deg);
+    }
+    to{
+        transform:rotate(15deg);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Te Rawr Mucho Dani ❤️</h1>
+
+<div class="dino">
+
+    <div class="cola"></div>
+
+    <div class="pico p1"></div>
+    <div class="pico p2"></div>
+    <div class="pico p3"></div>
+
+    <div class="cuerpo"></div>
+
+    <div class="barriga"></div>
+
+    <div class="cabeza">
+
+        <div class="ojo"></div>
+        <div class="ojo ojo2"></div>
+
+        <div class="hocico">
+            <div class="boca"></div>
+        </div>
+
+    </div>
+
+    <div class="brazo"></div>
+    <div class="brazo brazo2"></div>
+
+    <div class="pierna"></div>
+    <div class="pierna pierna2"></div>
+
+</div>
+
+<div id="mensaje">
+    Dani... rawr significa “te amo muchísimo” en dinosaurio 🦖❤️
+</div>
+
+<button onclick="mensajeRandom()">
+    Pícale aquí Dani ❤️
+</button>
+
+<script>
+
+const mensajes = [
+
+"Te rawr mucho Dani ❤️",
+"Eres mi niña favorita 🥺",
+"Mi dinosaurio interior te ama 🦖",
+"Contigo todo se siente bonito ✨",
+"Te escogería en todas mis vidas 💖",
+"Dani, haces feliz a este dinosaurio ❤️",
+"Rawr = Te amo demasiado 🦕"
+
+];
+
+function mensajeRandom(){
+
+    let random = Math.floor(Math.random() * mensajes.length);
+
+    document.getElementById("mensaje").innerHTML = mensajes[random];
+
+    crearCorazon();
+}
+
+function crearCorazon(){
+
+    const heart = document.createElement("div");
+
+    heart.classList.add("corazon");
+
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * window.innerWidth + "px";
+
+    heart.style.top = window.innerHeight + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },4000);
+}
+
+setInterval(crearCorazon,900);
+
+</script>
+
+</body>
+</html>
